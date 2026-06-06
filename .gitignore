@@ -1,0 +1,19 @@
+# Rust build output
+/target
+
+# Runtime data + per-run logs (lash session state, traces, attachments, sqlite)
+/.lash-zork
+/sessions
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Editor / OS noise
+.DS_Store
+*.swp
+*.swo
+*~
+.idea/
+.vscode/

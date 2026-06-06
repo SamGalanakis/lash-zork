@@ -1,0 +1,54 @@
+{
+ "Forest": [
+  [
+   "trees in all directions",
+   "Forest (1)"
+  ],
+  [
+   "dimly lit forest",
+   "Forest (2)"
+  ]
+ ],
+ "Clearing": [
+  [
+   "forest surrounding you on all sides",
+   "Clearing (north)"
+  ],
+  [
+   "well marked forest path",
+   "Clearing"
+  ]
+ ],
+ "Frigid River": [
+  [
+   "dam",
+   "Frigid River (1)"
+  ],
+  [
+   "cliffs",
+   "Frigid River (2)"
+  ],
+  [
+   "sandy beach",
+   "Frigid River (3)"
+  ],
+  [
+   "beach",
+   "Frigid River (4)"
+  ],
+  [
+   "falls",
+   "Frigid River (5)"
+  ]
+ ],
+ "Cave": [
+  [
+   "damp cave",
+   "Cave (near Hades)"
+  ],
+  [
+   "cave",
+   "Cave (near Atlantis)"
+  ]
+ ]
+}

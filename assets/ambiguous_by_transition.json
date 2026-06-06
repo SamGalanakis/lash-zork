@@ -1,0 +1,458 @@
+[
+ [
+  "South of House",
+  "south",
+  "Forest",
+  "Forest (3)"
+ ],
+ [
+  "Forest (3)",
+  "north",
+  "Clearing",
+  "Clearing"
+ ],
+ [
+  "Clearing",
+  "south",
+  "Forest",
+  "Forest (3)"
+ ],
+ [
+  "Clearing",
+  "north",
+  "Forest",
+  "Forest (4)"
+ ],
+ [
+  "Clearing",
+  "west",
+  "Forest",
+  "Forest (1)"
+ ],
+ [
+  "Clearing (north)",
+  "east",
+  "Forest",
+  "Forest (2)"
+ ],
+ [
+  "Forest (2)",
+  "west",
+  "Clearing",
+  "Clearing (north)"
+ ],
+ [
+  "Forest (4)",
+  "south",
+  "Clearing",
+  "Clearing"
+ ],
+ [
+  "Forest (4)",
+  "west",
+  "Forest",
+  "Forest (4)"
+ ],
+ [
+  "Forest Path",
+  "west",
+  "Forest",
+  "Forest (1)"
+ ],
+ [
+  "Forest Path",
+  "east",
+  "Forest",
+  "Forest (4)"
+ ],
+ [
+  "Forest (1)",
+  "east",
+  "Forest",
+  "Forest (1)"
+ ],
+ [
+  "Forest (1)",
+  "north",
+  "Clearing",
+  "Clearing (north)"
+ ],
+ [
+  "Winding Passage",
+  "west",
+  "Cave",
+  "Cave (near Hades)"
+ ],
+ [
+  "Entrance to Hades",
+  "north",
+  "Cave",
+  "Cave (near Hades)"
+ ],
+ [
+  "Twisting Passage",
+  "east",
+  "Cave",
+  "Cave (near Atlantis)"
+ ],
+ [
+  "Atlantis Room",
+  "up",
+  "Cave",
+  "Cave (near Atlantis)"
+ ],
+ [
+  "Troll Room",
+  "west",
+  "Maze",
+  "Maze (1)"
+ ],
+ [
+  "Grating Room",
+  "south",
+  "Maze",
+  "Maze (10)"
+ ],
+ [
+  "Cyclops Room",
+  "east",
+  "Maze",
+  "Maze (15)"
+ ],
+ [
+  "Maze (1)",
+  "south",
+  "Maze",
+  "Maze (2)"
+ ],
+ [
+  "Maze (1)",
+  "west",
+  "Maze",
+  "Maze (3)"
+ ],
+ [
+  "Maze (1)",
+  "east",
+  "Maze",
+  "Maze (4)"
+ ],
+ [
+  "Maze (2)",
+  "south",
+  "Maze",
+  "Maze (3)"
+ ],
+ [
+  "Maze (2)",
+  "east",
+  "Maze",
+  "Maze (5)"
+ ],
+ [
+  "Maze (2)",
+  "up",
+  "Maze",
+  "Maze (1)"
+ ],
+ [
+  "Maze (3)",
+  "north",
+  "Maze",
+  "Maze (2)"
+ ],
+ [
+  "Maze (3)",
+  "up",
+  "Maze",
+  "Maze (1)"
+ ],
+ [
+  "Maze (3)",
+  "east",
+  "Maze",
+  "Maze (4)"
+ ],
+ [
+  "Maze (4)",
+  "west",
+  "Maze",
+  "Maze (3)"
+ ],
+ [
+  "Maze (4)",
+  "north",
+  "Maze",
+  "Maze (1)"
+ ],
+ [
+  "Maze (5)",
+  "south",
+  "Maze",
+  "Maze (6)"
+ ],
+ [
+  "Maze (5)",
+  "west",
+  "Maze",
+  "Maze (2)"
+ ],
+ [
+  "Maze (6)",
+  "north",
+  "Maze",
+  "Maze (5)"
+ ],
+ [
+  "Maze (6)",
+  "east",
+  "Maze",
+  "Maze (7)"
+ ],
+ [
+  "Maze (6)",
+  "south",
+  "Maze",
+  "Maze (9)"
+ ],
+ [
+  "Maze (6)",
+  "down",
+  "Maze",
+  "Maze (9)"
+ ],
+ [
+  "Maze (7)",
+  "west",
+  "Maze",
+  "Maze (6)"
+ ],
+ [
+  "Maze (7)",
+  "south",
+  "Maze",
+  "Maze (14)"
+ ],
+ [
+  "Maze (8)",
+  "west",
+  "Maze",
+  "Maze (14)"
+ ],
+ [
+  "Maze (8)",
+  "north",
+  "Maze",
+  "Maze (14)"
+ ],
+ [
+  "Maze (9)",
+  "north",
+  "Maze",
+  "Maze (6)"
+ ],
+ [
+  "Maze (9)",
+  "south",
+  "Maze",
+  "Maze (13)"
+ ],
+ [
+  "Maze (9)",
+  "east",
+  "Maze",
+  "Maze (14)"
+ ],
+ [
+  "Maze (10)",
+  "north",
+  "Maze",
+  "Maze (13)"
+ ],
+ [
+  "Maze (10)",
+  "east",
+  "Maze",
+  "Maze (15)"
+ ],
+ [
+  "Maze (10)",
+  "west",
+  "Maze",
+  "Maze (11)"
+ ],
+ [
+  "Maze (11)",
+  "north",
+  "Maze",
+  "Maze (12)"
+ ],
+ [
+  "Maze (11)",
+  "east",
+  "Maze",
+  "Maze (13)"
+ ],
+ [
+  "Maze (11)",
+  "up",
+  "Maze",
+  "Maze (12)"
+ ],
+ [
+  "Maze (12)",
+  "south",
+  "Maze",
+  "Maze (11)"
+ ],
+ [
+  "Maze (12)",
+  "down",
+  "Maze",
+  "Maze (11)"
+ ],
+ [
+  "Maze (13)",
+  "north",
+  "Maze",
+  "Maze (9)"
+ ],
+ [
+  "Maze (13)",
+  "south",
+  "Maze",
+  "Maze (10)"
+ ],
+ [
+  "Maze (13)",
+  "west",
+  "Maze",
+  "Maze (11)"
+ ],
+ [
+  "Maze (13)",
+  "up",
+  "Maze",
+  "Maze (6)"
+ ],
+ [
+  "Maze (14)",
+  "west",
+  "Maze",
+  "Maze (7)"
+ ],
+ [
+  "Maze (14)",
+  "south",
+  "Maze",
+  "Maze (8)"
+ ],
+ [
+  "Maze (14)",
+  "north",
+  "Maze",
+  "Maze (9)"
+ ],
+ [
+  "Maze (15)",
+  "west",
+  "Maze",
+  "Maze (10)"
+ ],
+ [
+  "Smelly Room",
+  "down",
+  "Coal Mine",
+  "Coal Mine (1)"
+ ],
+ [
+  "Shaft Room",
+  "down",
+  "Coal Mine",
+  "Coal Mine (1)"
+ ],
+ [
+  "Coal Mine (1)",
+  "north",
+  "Coal Mine",
+  "Coal Mine (2)"
+ ],
+ [
+  "Coal Mine (1)",
+  "east",
+  "Coal Mine",
+  "Coal Mine (4)"
+ ],
+ [
+  "Coal Mine (2)",
+  "south",
+  "Coal Mine",
+  "Coal Mine (1)"
+ ],
+ [
+  "Coal Mine (2)",
+  "east",
+  "Coal Mine",
+  "Coal Mine (3)"
+ ],
+ [
+  "Coal Mine (3)",
+  "west",
+  "Coal Mine",
+  "Coal Mine (2)"
+ ],
+ [
+  "Coal Mine (3)",
+  "south",
+  "Coal Mine",
+  "Coal Mine (4)"
+ ],
+ [
+  "Coal Mine (4)",
+  "north",
+  "Coal Mine",
+  "Coal Mine (3)"
+ ],
+ [
+  "Coal Mine (4)",
+  "west",
+  "Coal Mine",
+  "Coal Mine (1)"
+ ],
+ [
+  "Maze (4)",
+  "east",
+  "Dead End",
+  "Dead End"
+ ],
+ [
+  "Maze (5)",
+  "east",
+  "Dead End",
+  "Dead End"
+ ],
+ [
+  "Maze (7)",
+  "east",
+  "Dead End",
+  "Dead End"
+ ],
+ [
+  "Maze (8)",
+  "east",
+  "Dead End",
+  "Dead End"
+ ],
+ [
+  "Maze (12)",
+  "west",
+  "Dead End",
+  "Dead End"
+ ],
+ [
+  "Maze (15)",
+  "east",
+  "Dead End",
+  "Dead End"
+ ]
+]

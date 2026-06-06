@@ -1,0 +1,25 @@
+[package]
+name = "lash-zork"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "Run zork-bench on the lash agentic substrate (RLM protocol). Reuses zork-bench's tools, replaces its harness with lash."
+
+[[bin]]
+name = "lash-zork"
+path = "src/main.rs"
+
+[dependencies]
+# Pinned to the latest lash `main` commit at build time.
+lash = { package = "lash-runtime", git = "https://github.com/SamGalanakis/lash", rev = "09d86b559e6e77468662a25668ce3c96923c17ca" }
+lash-provider-openai = { git = "https://github.com/SamGalanakis/lash", rev = "09d86b559e6e77468662a25668ce3c96923c17ca" }
+lash-turso-store = { git = "https://github.com/SamGalanakis/lash", rev = "09d86b559e6e77468662a25668ce3c96923c17ca" }
+
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "process", "io-util", "sync", "time"] }
+async-trait = "0.1"
+serde_json = "1"
+clap = { version = "4", features = ["derive"] }
+anyhow = "1"
+chrono = { version = "0.4", features = ["clock"] }
+regex = "1"
+dotenvy = "0.15"

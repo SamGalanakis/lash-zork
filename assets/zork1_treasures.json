@@ -1,0 +1,146 @@
+[
+  {
+    "id": "egg",
+    "synonyms": [
+      "jewel-encrusted egg",
+      "jeweled egg",
+      "golden egg",
+      "egg"
+    ]
+  },
+  {
+    "id": "painting",
+    "synonyms": [
+      "painting",
+      "portrait"
+    ]
+  },
+  {
+    "id": "platinum_bar",
+    "synonyms": [
+      "platinum bar",
+      "bar"
+    ]
+  },
+  {
+    "id": "trunk",
+    "synonyms": [
+      "trunk of jewels",
+      "trunk"
+    ]
+  },
+  {
+    "id": "pot_of_gold",
+    "synonyms": [
+      "pot of gold",
+      "pot"
+    ]
+  },
+  {
+    "id": "skull",
+    "synonyms": [
+      "crystal skull",
+      "skull"
+    ]
+  },
+  {
+    "id": "diamond",
+    "synonyms": [
+      "huge diamond",
+      "diamond"
+    ]
+  },
+  {
+    "id": "bracelet",
+    "synonyms": [
+      "sapphire bracelet",
+      "bracelet"
+    ]
+  },
+  {
+    "id": "bag_of_coins",
+    "synonyms": [
+      "bag of coins",
+      "leather bag",
+      "bag"
+    ]
+  },
+  {
+    "id": "coffin",
+    "synonyms": [
+      "gold coffin",
+      "coffin"
+    ]
+  },
+  {
+    "id": "scepter",
+    "synonyms": [
+      "sceptre",
+      "scepter"
+    ]
+  },
+  {
+    "id": "coal",
+    "synonyms": [
+      "small pile of coal",
+      "coal"
+    ]
+  },
+  {
+    "id": "torch",
+    "synonyms": [
+      "ivory torch",
+      "torch"
+    ]
+  },
+  {
+    "id": "trident",
+    "synonyms": [
+      "crystal trident",
+      "trident"
+    ]
+  },
+  {
+    "id": "egyptian_coin",
+    "synonyms": [
+      "gold coin",
+      "egyptian coin",
+      "coin"
+    ]
+  },
+  {
+    "id": "statue",
+    "synonyms": [
+      "statue",
+      "statuette"
+    ]
+  },
+  {
+    "id": "chalice",
+    "synonyms": [
+      "silver chalice",
+      "chalice"
+    ]
+  },
+  {
+    "id": "figurine",
+    "synonyms": [
+      "jade figurine",
+      "figurine"
+    ]
+  },
+  {
+    "id": "jewels",
+    "synonyms": [
+      "pile of jewels",
+      "jewels"
+    ]
+  },
+  {
+    "id": "rare_book",
+    "synonyms": [
+      "rare book",
+      "book"
+    ]
+  }
+]
